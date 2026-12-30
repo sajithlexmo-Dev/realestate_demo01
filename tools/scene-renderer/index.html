@@ -1,0 +1,14 @@
+<!doctype html>
+<meta charset="utf-8" />
+<title>Scene renderer</title>
+<style>
+  body { margin: 0; background: #111; color: #ddd; font: 13px system-ui; }
+  canvas { width: 100%; display: block; }
+  p { padding: 8px 12px; margin: 0; }
+</style>
+<canvas id="c"></canvas>
+<p id="log">ready — in the console: <code>renderSequence("hero")</code>, <code>renderStills("ashgrove")</code></p>
+<script type="importmap">
+  { "imports": { "three": "/node_modules/three/build/three.module.js", "three/addons/": "/node_modules/three/examples/jsm/" } }
+</script>
+<script type="module" src="/tools/scene-renderer/main.js"></script>
